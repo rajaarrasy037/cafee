@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "461714272780",
+    "project_id": "caferaja-405a1",
+    "storage_bucket": "caferaja-405a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461714272780:android:7c3ec7a3a501f4d69bf429",
+        "android_client_info": {
+          "package_name": "com.example.cafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMx3xeuIY-evugI0BbJxX2de1S8_zlCno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
